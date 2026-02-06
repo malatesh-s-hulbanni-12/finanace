@@ -18,7 +18,7 @@ function FetchDataPage() {
       setLoading(true)
       setError('')
       
-      const response = await axios.get('/api/data')
+      const response = await axios.get('https://finanace-one.vercel.app/api/data')
       
       // Handle different response structures
       let fetchedData = []

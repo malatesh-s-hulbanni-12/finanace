@@ -16,6 +16,6 @@
     }
   ],
   "env": {
-    "VITE_API_URL": "https://your-backend-app.vercel.app"
+    "VITE_API_URL": "https://finanace-one.vercel.app"
   }
 }
